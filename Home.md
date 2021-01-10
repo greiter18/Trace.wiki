@@ -1,1 +1,6 @@
 Welcome to the Strava wiki!
+
+
+[MVP List](https://github.com/greiter18/Strava/wiki/MVP-List)
+
+[Schema](https://github.com/greiter18/Strava/wiki/Schema)
