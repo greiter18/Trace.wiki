@@ -11,8 +11,8 @@
 | updated_at      | datetime  | not null                  |   
 
 * User has_many `routes`
-* User has_many workouts through routes
-* User has_many comments
+* User has_many workouts through `routes`
+* User has_many `comments`
 * User profile picture
 
 ## Route
@@ -28,9 +28,9 @@
 | created_at  | datetime  | not null              |  
 | updated_at  | datetime  | not null              |   
 
-* route belongs to User
-* route has_many workouts
-* image route included
+* route belongs to `User`
+* route has_many `workouts`
+* image of route included
 
 ## Workout
 
@@ -48,8 +48,8 @@
 | updated_at  | datetime  | not null              |    
 
 
-* Workout's route_id belongs_to route
-* Workout has_many comments
+* Workout's `route_id` belongs_to `route`
+* Workout has_many `comments`
 
 ## Friends
 
@@ -73,5 +73,5 @@
 | created_at  | datetime  | not null              |   
 | updated_at  | datetime  | not null              |   
 
-* comments belong_to users
-* comments belong_to workouts
+* comments belong_to `users`
+* comments belong_to `workouts`
