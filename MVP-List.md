@@ -1,4 +1,4 @@
-1. Hosting on Heroku (01/19/2020)
+> > 1. Hosting on Heroku (01/19/2020)
 
 2. New account creation, login, and guest/demo login (01/19/2020, 2 days)
 * Home page will have a sign up / log-in buttons
@@ -17,10 +17,12 @@
 * Previous workouts will be displayed.
 * You can click into a workout for more details.
 
-5. Workout Stats/Totals (01/26/2018, 1 day)
+5. Workout Stats/Totals (01/27/2018, 1 day)
 * Users can go into their profile and view previous workouts
 * Users can click into a workout for more details.
+* User van view route details ie, distance, completed?
 * Users can click if the route was completed.
+
 
 6. Friends (01/28/2020, 1 day)
 * Users can search for friends.
