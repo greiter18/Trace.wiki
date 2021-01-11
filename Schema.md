@@ -39,7 +39,7 @@
 | title       | string    | not null              |
 | description | string    | not null              |
 | time        | float     | not null              |
-| day         | float     | not null              |
+| day         | integer     | not null              |
 | route_id    | integer   | not null              |
 | type        |string     | not null              |
 | completed   |boolean    | not null              |
