@@ -10,7 +10,7 @@
 | created_at      | datetime  | not null                  |   
 | updated_at      | datetime  | not null                  |   
 
-* User has_many routes
+* User has_many `routes`
 * User has_many workouts through routes
 * User has_many comments
 * User profile picture
