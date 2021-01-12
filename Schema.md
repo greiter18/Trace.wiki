@@ -46,7 +46,7 @@
 | created_at  | datetime  | not null              |  
 | updated_at  | datetime  | not null              |    
 
-
+* Optional image of run can be included
 * Workout's `route_id` belongs_to `route`
 * Workout has_many `comments`
 
