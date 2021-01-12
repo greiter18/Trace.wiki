@@ -60,9 +60,9 @@
         modal: true/false
     },
     errors:{
-        login:["Incorrect username/password"],
-        routeForm:['Route needs a title'],
-        workOutForm:['Workout needs a title']
+        login:["Incorrect username/password", "Username already exist"],
+        routeForm:['Route needs a title', 'Route Needs a Starting Point', 'Route Needs a End Point'],
+        workOutForm:['Workout needs a title', "Workout Needs a Route"]
 
 
     },
