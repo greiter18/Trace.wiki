@@ -25,11 +25,20 @@
         routes: {
             1: {
                 id: 1,
+                userId: 1,
                 title: 'park run',
                 startPoint: [40.630817, 74.1076513],//coordinates
-                endPoint: [40.626070, 74.133939],//coordinates,
-                imgUrl: 
-             }
+                endPoint: [40.626070, 74.133939],//coordinates
+                imgUrl: 'https://www.google.com/maps'  //GPS image of the route included
+
+             },
+            2: {
+                id: 2,
+                userId: 1,
+                title: 'neighborhood run',
+                startPoint: [41.340817, 72.10344513],//coordinates
+                endPoint: [43.4355070, 73.1455939],//coordinates
+            }
          },
         comments: {
             1:{
@@ -47,7 +56,7 @@
             }
         }
     },
-    ui: {
+    ul: {
         modal: true/false
     },
     errors:{
