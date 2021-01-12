@@ -47,7 +47,7 @@
             }
         }
     },
-    ul: {
+    ui: {
         modal: true/false
     },
     errors:{
