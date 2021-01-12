@@ -27,7 +27,8 @@
                 id: 1,
                 title: 'park run',
                 startPoint: [40.630817, 74.1076513],//coordinates
-                endPoint: [40.626070, 74.133939],//coordinates
+                endPoint: [40.626070, 74.133939],//coordinates,
+                imgUrl: 
              }
          },
         comments: {
