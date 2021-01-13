@@ -9,7 +9,7 @@ HTML
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-## GET /api/users/ :user_id/routes
+
 ### routes
 
 * `GET /api/routes` - returns all routes (filtered by data/params)
