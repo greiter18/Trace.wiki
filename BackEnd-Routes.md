@@ -21,12 +21,11 @@ HTML
 ### workout
 
 * `GET /api/workouts` - returns all workouts 
-* `GET /api/workouts/:id` - returns specific workout
-* `POST /api/workouts` - creates a workout
+* `GET /api/workouts/:id` - goes to a specific workout
+* `POST /api/workouts` - create a workout
 * `PATCH /api/workouts/:id` - edit a workout
 * `DELETE /api/workouts/:id` - remove a workout
 ### comments
 * `POST /api/comments` - comment on a route
 * `DELETE /api/comments/:id` - delete a comment
 
-* Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
