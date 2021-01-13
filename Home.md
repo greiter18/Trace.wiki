@@ -8,3 +8,5 @@ Welcome to the Strava wiki!
 [State](https://github.com/greiter18/Strava/wiki/State)
 
 [Backend Routes](https://github.com/greiter18/Strava/wiki/BackEnd-Routes)
+
+[Frontend Routes](https://github.com/greiter18/Strava/wiki/Frontend-Routes)
