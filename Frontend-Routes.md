@@ -1,7 +1,7 @@
-+`Root`
-  + `App`
-     +`NavBar`
-        +`Main component will render here`
++ `Root`
+ + `App`
+  + `NavBar`
+   + `Main component will render here`
       
 + `/`
  + `Splash`
