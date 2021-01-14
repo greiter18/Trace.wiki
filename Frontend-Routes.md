@@ -1,8 +1,8 @@
 +`Root`
   + `App`
      +`NavBar`
+        +`Main component will render here`
       
-
 + `/`
  + `Splash`
 + `/login`
@@ -32,3 +32,5 @@
 + `/workout/:routesId/edit`
   + `EditRoute Form`
   + `Map`
++ `/workout/:new`
+  +`WorkoutFormComponent`
