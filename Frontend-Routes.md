@@ -1,7 +1,7 @@
 + `Root`
- + `App`
-  + `NavBar`
-   + `Main component will render here`
+   + `App`
+     + `NavBar`
+        + `Main component will render here`
       
 + `/`
  + `Splash`
@@ -22,15 +22,19 @@
   + `RouteFormComponent`
   + `Map`
 + `/routes/:routesId/edit`
-  + `EditRoute Form`
+  + `EditRouteForm`
   + `Map`
 
 + `/workout/index`
    + `WorkoutIndexItem`
    + `DeleteWorkoutForm`
    + `RouteImage`
-+ `/workout/:routesId/edit`
-  + `EditRoute Form`
++ `/workout/:workoutId/edit`
+  + `EditRouteForm`
   + `Map`
 + `/workout/:new`
   +`WorkoutFormComponent`
+
+### Bonus
++ `/user/:id`
+  +`userShow`
