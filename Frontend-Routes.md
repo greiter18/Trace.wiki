@@ -1,19 +1,34 @@
++`Root`
+  + `App`
+     +`NavBar`
+      
+
 + `/`
  + `Splash`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
-   + `ChirpIndex`
-      + `ChirpIndexItem`
+
 + `/users/:userId`
   + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
+  + `WorkoutIndex`
+    + `WorkoutIndexItem`
++ `/routes/index`
+   + `RouteIndexItem`
+   + `DeleteRouteForm`
+   + `RouteImage`
++ `/routes/new`
+  + `RouteFormComponent`
+  + `Map`
++ `/routes/:routesId/edit`
+  + `EditRoute Form`
+  + `Map`
+
++ `/workout/index`
+   + `WorkoutIndexItem`
+   + `DeleteWorkoutForm`
+   + `RouteImage`
++ `/workout/:routesId/edit`
+  + `EditRoute Form`
+  + `Map`
