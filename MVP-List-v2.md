@@ -22,20 +22,21 @@
 * Users can delete workouts
 
 
-### 4. Feed (01/25/2020, 2 days)
+### 5. Feed (01/25/2020, 2 days)
 * Previous workouts will be displayed.
 * You can click into a workout for more details.
 
-### 5. Workout Stats/Totals (01/27/2018, 1 day)
+### 6. Workout Stats/Totals (01/27/2018, 1 day)
 * Users can go into their profile and view previous workouts
 * Users can click into a workout for more details.
 * Total workouts will be tallied underneath the profile component
 * Total miles will be tallied underneath the profile component
 
+### 7. Production README (01/29/2020 0.5 days)
+
 ### Bonus
-### 6. Friends (01/28/2020, 1 day)
+### Friends (01/28/2020, 1 day)
 * Users can search for friends.
 * Users can become friends with other users.
 * Users can comments on friends workouts.
 
-### 7. Production README (01/29/2020 0.5 days)
