@@ -6,7 +6,7 @@
             1:{
                 id: 1,
                 userName: 'Frank',
-                imgUrl: null //optional profile image
+               
             }
         },
         workouts: {
@@ -18,8 +18,6 @@
                 day: "01/11/20",
                 type: "long run",
                 routeId: 1,
-                completed: "yes",
-                imgUrl: null //optional images can be uploaded 
             }
         },
         routes: {
@@ -27,8 +25,10 @@
                 id: 1,
                 userId: 1,
                 title: 'park run',
-                startPoint: [40.630817, 74.1076513],//coordinates
-                endPoint: [40.626070, 74.133939],//coordinates
+                startPointLat: 40.630817,//coordinates
+                startPointLong:74.1076513,//coordinates
+                endPointLat: 40.626070, //coordinates
+                endPointLong: 74.133939,//coordinates
                 imgUrl: 'https://www.google.com/maps'  //GPS image of the route included
 
              },
@@ -45,7 +45,9 @@
                 id: 5,
                 userId: 1,
                 comment:'NICE RUN!!!',
+                date: 1/22/20
                 workOutID:3
+
            }
         },
         friends:{
@@ -56,7 +58,7 @@
             }
         }
     },
-    ul: {
+    ui: {
         modal: true/false
     },
     errors:{
