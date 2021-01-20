@@ -47,6 +47,8 @@
 * Workout's `route_id` belongs_to `route`
 * Workout has_many `comments`
 
+## Bonus
+
 ## friends
 
 | column name | data type | details               |
