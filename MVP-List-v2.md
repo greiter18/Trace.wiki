@@ -30,7 +30,7 @@
 * Users can go into their profile and view previous workouts
 * Users can click into a workout for more details.
 * Total workouts will be tallied underneath the profile component
-* Total miles will be tallied underneath the profile component
+
 
 ### 7. Production README (01/29/2020 0.5 days)
 
@@ -39,4 +39,7 @@
 * Users can search for friends.
 * Users can become friends with other users.
 * Users can comments on friends workouts.
+
+### Mileage
+* Total miles will be tallied underneath the profile component
 
